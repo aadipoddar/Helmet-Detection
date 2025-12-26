@@ -1,0 +1,28 @@
+This is the dataset with all the files provided, study and analysis it completely,
+create a google colab file for the same,
+apply more than 8 to 10 good machine learning and vision models on the dataset as necessary according to the dataset whichever fits the best,
+use AutoAugment or learned augmentation policies, Modern vision transformer architectures like DeiT or Swin Transformer 
+DinoV3 or DinoV2 for feature extraction as necessary,
+train the models with proper hyperparameter tuning,
+create a detailed research specific colab file with proper excel exports in each step and high quality graphs, charts and visualizations.
+Study the dataset accordingly for null empty values,
+use all files provided as necessary,
+and train good models that suits the best with proper and accurate hyperparameter tuning.
+Run the files in the colab and check and fix the errors as necessary,
+fix the errors and try to improve the results as possible,
+do it step by step 
+
+
+https://www.kaggle.com/datasets/andrewmvd/helmet-detection
+
+Download the dataset directly instead of uploading 
+
+import kagglehub
+
+# Download latest version
+path = kagglehub.dataset_download("andrewmvd/helmet-detection")
+
+print("Path to dataset files:", path)
+
+keep everything simple so it runs on colab CPU, not too heavy
+run all the cells , check and fix errors as necessary and improve results if necessary
